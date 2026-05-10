@@ -1,0 +1,108 @@
+/* style.css · 个人博客 · 极简 & 响应式卡片 */
+
+/* 全局重置 */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: #f4f7fa;
+  color: #1c2a3a;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* 头部 (柔和渐变) */
+.blog-header {
+  background: linear-gradient(135deg, #2b4450, #0d2b3e);
+  color: white;
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+}
+
+.blog-header h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.blog-header p {
+  margin-top: 0.4rem;
+  opacity: 0.78;
+  font-size: 1rem;
+}
+
+/* 内容容器 - 响应式宽度 */
+.container {
+  max-width: 740px;
+  margin: 2.2rem auto;
+  padding: 0 1.2rem;
+  flex: 1;
+  width: 100%;
+}
+
+/* 文章卡片 */
+.post-card {
+  background: white;
+  border-radius: 20px;
+  padding: 1.8rem 1.8rem 2rem;
+  margin-bottom: 1.8rem;
+  box-shadow: 0 8px 18px rgba(0, 20, 30, 0.04);
+  transition: transform 0.15s;
+}
+
+.post-card:hover {
+  transform: translateY(-2px);
+}
+
+.post-card h2 {
+  font-size: 1.4rem;
+  color: #1b3a4a;
+  margin-bottom: 0.25rem;
+}
+
+.post-card time {
+  display: inline-block;
+  font-size: 0.8rem;
+  color: #6f7f8c;
+  margin-bottom: 0.5rem;
+}
+
+.post-card p {
+  color: #2e4658;
+  margin: 0.6rem 0 1rem;
+  font-size: 0.95rem;
+}
+
+.read-more {
+  display: inline-block;
+  color: #2b6f8a;
+  font-weight: 500;
+  text-decoration: none;
+  padding: 0.2rem 0 0.2rem;
+  border-bottom: 2px solid transparent;
+  transition: border 0.2s;
+}
+
+.read-more:hover {
+  border-bottom-color: #2b6f8a;
+}
+
+/* 页脚 */
+.blog-footer {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  color: #4a5f70;
+  border-top: 1px solid rgba(0,0,0,0.02);
+  background: white;
+  font-size: 0.9rem;
+}
+
+/* 响应式 - 移动端 */
+@media (max-width: 600px) {
+  .blog-header { padding: 2rem 1rem; }
+  .blog-header h1 { font-size: 1.6rem; }
+  .post-card { padding: 1.4rem; }
+  .post-card h2 { font-size: 1.2rem; }
+}

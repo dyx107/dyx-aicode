@@ -1,0 +1,146 @@
+/* 技术博客 · 风格：干净卡片 + 科技蓝细节，完全响应式 */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background: #f5f8fc;
+  color: #1e293b;
+  line-height: 1.6;
+}
+.container { max-width: 1260px; margin: 0 auto; padding: 0 1.2rem; }
+
+/* 头部 / 导航 */
+.header {
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+  padding: 0.8rem 0;
+  position: relative;
+  z-index: 5;
+}
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  height: 42px;
+  width: auto;
+  object-fit: contain;
+}
+.nav-links a {
+  margin-left: 1.8rem;
+  text-decoration: none;
+  color: #1e3a5f;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: #2563eb; }
+
+/* Banner 主视觉 —— 代码/科技氛围 */
+.banner {
+  background: linear-gradient(135deg, #1b2b46, #0f1f33), url('https://images.pexels.com/photos/25437427/pexels-photo-25437427.jpeg?auto=compress&cs=tinysrgb&h=350') center/cover no-repeat;
+  background-blend-mode: overlay;
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0 0 32px 32px;
+  margin-bottom: 2.2rem;
+}
+.banner-overlay {
+  text-align: center;
+  padding: 2.8rem 1.5rem;
+  color: white;
+}
+.banner h1 {
+  font-size: 2.6rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+.banner p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin-top: 0.5rem;
+}
+
+/* 两栏布局 */
+.main-content {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 2rem;
+  padding-bottom: 2.8rem;
+}
+
+/* 文章卡片 */
+.articles { display: flex; flex-direction: column; gap: 1.6rem; }
+.card {
+  background: white;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 20, 40, 0.04);
+  transition: transform 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+.card:hover { transform: translateY(-3px); }
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+.card-body { padding: 1.2rem 1.5rem 1.6rem; }
+.card-body h2 { font-size: 1.3rem; margin-bottom: 0.3rem; color: #0b1f33; }
+.card-body p { color: #2d4b65; font-size: 0.95rem; margin-bottom: 0.8rem; }
+.tag {
+  display: inline-block;
+  background: #e8edf5;
+  padding: 0.15rem 0.9rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  color: #2a4d6e;
+  margin-right: 0.4rem;
+  margin-bottom: 0.3rem;
+}
+.arch-tag { background: #d4e2f0; color: #1b3b5c; font-weight: 500; }
+
+/* 右侧边栏 */
+.sidebar { display: flex; flex-direction: column; gap: 1.5rem; }
+.side-card {
+  background: white;
+  border-radius: 24px;
+  padding: 1.3rem 1.2rem 1.5rem;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.02);
+}
+.side-icon {
+  width: 48px; height: 48px; object-fit: contain;
+  margin-bottom: 0.3rem;
+}
+.side-card h3 { font-size: 1.1rem; margin-bottom: 0.8rem; color: #0b1f33; }
+.side-card ul { list-style: none; }
+.side-card li { padding: 0.4rem 0; border-bottom: 1px solid #f0f3f8; }
+.side-card li a { text-decoration: none; color: #2c4a66; font-size: 0.9rem; transition: color 0.2s; }
+.side-card li a:hover { color: #1d4ed8; }
+
+/* 页脚 */
+.footer {
+  text-align: center;
+  padding: 1.8rem 0;
+  background: white;
+  border-top: 1px solid #eef2f7;
+  color: #3f5c75;
+  font-size: 0.9rem;
+}
+
+/* 响应式 */
+@media (max-width: 780px) {
+  .main-content { grid-template-columns: 1fr; }
+  .banner h1 { font-size: 2rem; }
+  .header-inner { flex-wrap: wrap; gap: 0.6rem; }
+  .nav-links a { margin-left: 1rem; }
+}
+@media (max-width: 500px) {
+  .banner { min-height: 140px; }
+  .banner h1 { font-size: 1.6rem; }
+  .card-body h2 { font-size: 1.1rem; }
+}

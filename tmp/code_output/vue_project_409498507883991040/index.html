@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>陈一鸣 · 个人主页</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+      background: #f4f7fa;
+      color: #1c2a3a;
+      line-height: 1.6;
+    }
+    .container { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+
+    nav {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 20px 0; border-bottom: 1px solid #dce3ec;
+    }
+    .logo { font-size: 1.3rem; font-weight: 700; color: #2c5282; }
+    nav a {
+      text-decoration: none; color: #2c5282; margin-left: 18px;
+      font-weight: 500; font-size: 0.9rem;
+    }
+    nav a:hover { color: #1a365d; }
+
+    .hero {
+      text-align: center; padding: 60px 20px 40px;
+    }
+    .hero img {
+      width: 100px; height: 100px; border-radius: 50%;
+      object-fit: cover; border: 4px solid #dce3ec; margin-bottom: 16px;
+    }
+    .hero h1 { font-size: 2rem; color: #0f172a; }
+    .hero p { color: #475569; max-width: 420px; margin: 6px auto 0; }
+    .social { margin-top: 14px; display: flex; justify-content: center; gap: 14px; }
+    .social a { color: #64748b; text-decoration: none; font-size: 0.9rem; }
+    .social a:hover { color: #2c5282; }
+
+    .section-title {
+      font-size: 1.3rem; margin: 40px 0 16px; color: #1a365d;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .section-title::after {
+      content: ''; flex: 1; height: 2px; background: #dce3ec;
+    }
+
+    .skills {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px;
+    }
+    .skill-item {
+      background: #fff; padding: 14px 18px; border-radius: 12px;
+      display: flex; align-items: center; gap: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    }
+    .skill-item .icon { font-size: 1.4rem; }
+    .skill-item .name { flex: 1; font-size: 0.9rem; font-weight: 500; }
+    .skill-item .bar {
+      width: 80px; height: 6px; background: #e8edf5; border-radius: 4px; overflow: hidden;
+    }
+    .skill-item .bar span { display: block; height: 100%; background: #2c5282; border-radius: 4px; }
+
+    .post-card {
+      background: #fff; border-radius: 16px; padding: 18px 20px;
+      margin-bottom: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    }
+    .post-card h3 { font-size: 1.05rem; color: #0f172a; }
+    .post-card .meta { font-size: 0.8rem; color: #94a3b8; margin: 4px 0 8px; }
+    .post-card p { color: #334155; font-size: 0.9rem; }
+    .post-card .tag {
+      display: inline-block; font-size: 0.7rem; background: #eef2f7;
+      color: #475569; padding: 2px 10px; border-radius: 12px; margin-right: 6px; margin-top: 8px;
+    }
+
+    .works {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px;
+    }
+    .work-card {
+      background: #fff; border-radius: 14px; overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    }
+    .work-card img { width: 100%; height: 120px; object-fit: cover; display: block; }
+    .work-card .info { padding: 12px 14px 14px; }
+    .work-card h4 { font-size: 0.9rem; color: #1a365d; }
+    .work-card p { font-size: 0.78rem; color: #4a5a72; margin-top: 4px; }
+
+    .about-card {
+      background: #fff; border-radius: 16px; padding: 24px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    }
+    .about-card p { margin-bottom: 10px; color: #2d4055; font-size: 0.95rem; }
+
+    .contact {
+      display: flex; justify-content: center; gap: 16px; margin: 30px 0 40px;
+    }
+    .contact a {
+      text-decoration: none; color: #2c5282; font-weight: 500;
+      padding: 8px 20px; border: 2px solid #dce3ec; border-radius: 30px;
+      font-size: 0.9rem; transition: all 0.2s;
+    }
+    .contact a:hover { background: #2c5282; color: #fff; border-color: #2c5282; }
+
+    footer {
+      text-align: center; padding: 24px 0; color: #5a6f88;
+      border-top: 1px solid #dce3ec; font-size: 0.85rem;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 1.6rem; }
+      .skills { grid-template-columns: 1fr; }
+      .works { grid-template-columns: 1fr; }
+      .contact { flex-direction: column; align-items: center; }
+      nav a { margin-left: 10px; font-size: 0.85rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <span class="logo">✦ 一鸣</span>
+      <div>
+        <a href="#skills">技能</a>
+        <a href="#posts">文章</a>
+        <a href="#works">作品</a>
+        <a href="#about">关于</a>
+      </div>
+    </nav>
+  </div>
+
+  <section class="hero">
+    <img src="https://picsum.photos/200/200?random=portrait" alt="头像">
+    <h1>陈一鸣</h1>
+    <p>全栈开发者 · 在技术与人文之间散步</p>
+    <div class="social">
+      <a href="#">GitHub</a>
+      <a href="#">掘金</a>
+      <a href="#">Twitter</a>
+    </div>
+  </section>
+
+  <div class="container">
+    <h2 class="section-title" id="skills">🛠️ 技能</h2>
+    <div class="skills">
+      <div class="skill-item"><span class="icon">⚛️</span><span class="name">Vue / React</span><div class="bar"><span style="width:90%"></span></div></div>
+      <div class="skill-item"><span class="icon">📱</span><span class="name">移动端开发</span><div class="bar"><span style="width:85%"></span></div></div>
+      <div class="skill-item"><span class="icon">🖥️</span><span class="name">Node.js</span><div class="bar"><span style="width:80%"></span></div></div>
+      <div class="skill-item"><span class="icon">🎨</span><span class="name">UI/UX 设计</span><div class="bar"><span style="width:70%"></span></div></div>
+    </div>
+
+    <h2 class="section-title" id="posts">📝 最新文章</h2>
+    <div class="post-card">
+      <h3>在代码中寻找秩序</h3>
+      <div class="meta">2025.03.15 · 6 分钟</div>
+      <p>简洁是终极的复杂。当我们用最少的行数表达逻辑，代码便有了诗意。</p>
+      <span class="tag">编程</span><span class="tag">工程化</span>
+    </div>
+    <div class="post-card">
+      <h3>《设计的生态学》读书笔记</h3>
+      <div class="meta">2025.03.08 · 4 分钟</div>
+      <p>好的设计像空气，存在而不打扰。后藤武的这本小书让我重新思考界面与人的关系。</p>
+      <span class="tag">阅读</span><span class="tag">设计</span>
+    </div>
+    <div class="post-card">
+      <h3>三年自由职业的得与失</h3>
+      <div class="meta">2025.02.20 · 8 分钟</div>
+      <p>三年前我离开公司，诚实地分享这三年里我收获了什么、又失去了什么。</p>
+      <span class="tag">职业</span><span class="tag">思考</span>
+    </div>
+
+    <h2 class="section-title" id="works">📂 精选作品</h2>
+    <div class="works">
+      <div class="work-card">
+        <img src="https://picsum.photos/400/240?random=w1" alt="作品1">
+        <div class="info"><h4>智慧零售平台</h4><p>实时数据看板与库存管理</p></div>
+      </div>
+      <div class="work-card">
+        <img src="https://picsum.photos/400/240?random=w2" alt="作品2">
+        <div class="info"><h4>个人博客系统</h4><p>基于 Vue3 的极简博客</p></div>
+      </div>
+      <div class="work-card">
+        <img src="https://picsum.photos/400/240?random=w3" alt="作品3">
+        <div class="info"><h4>天气小程序</h4><p>日均活跃用户 2w+</p></div>
+      </div>
+    </div>
+
+    <h2 class="section-title" id="about">🧑‍💻 关于我</h2>
+    <div class="about-card">
+      <p>你好！我是陈一鸣，一名全栈开发者，现居上海。喜欢用技术解决真实问题。</p>
+      <p>工作之余热衷于开源贡献、写技术博客，也喜欢摄影和徒步。相信好的代码就像好的文章——清晰、简洁、有温度。</p>
+      <p>目前就职于「云创科技」担任前端负责人。持续学习中，永远保持好奇心。</p>
+    </div>
+
+    <div class="contact">
+      <a href="#">📧 邮箱</a>
+      <a href="#">🐙 GitHub</a>
+      <a href="#">📝 掘金</a>
+    </div>
+  </div>
+
+  <footer><p>© 2025 陈一鸣 · 用代码创造可能性</p></footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('nav a').forEach(link => {
+        link.addEventListener('click', e => {
+          const target = document.querySelector(link.getAttribute('href'));
+          if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
+        });
+      });
+      document.querySelectorAll('.post-card, .work-card').forEach(el => {
+        el.addEventListener('click', () => {
+          const title = el.querySelector('h3, h4')?.innerText || '内容';
+          alert('📖 查看：' + title + '（演示交互）');
+        });
+      });
+    });
+  </script>
+</body>
+</html>

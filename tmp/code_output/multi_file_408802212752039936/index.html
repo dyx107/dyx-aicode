@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>用户登录首页</title>
+    <!-- 样式表 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 主容器：登录卡片 -->
+    <main class="login-container">
+        <div class="login-card">
+
+            <!-- 品牌 / 头像区域 -->
+            <div class="brand-area">
+                <div class="avatar">
+                    <!-- 占位头像图片 -->
+                    <img src="https://picsum.photos/120/120?random=1" alt="用户头像" width="120" height="120" loading="lazy">
+                </div>
+                <h1 class="app-title">欢迎回来</h1>
+                <p class="app-subtitle">请登录您的账户</p>
+            </div>
+
+            <!-- 登录表单 -->
+            <form id="loginForm" class="login-form" novalidate>
+                <!-- 用户名 / 邮箱 -->
+                <div class="input-group">
+                    <label for="username">用户名 / 邮箱</label>
+                    <input type="text" id="username" name="username" placeholder="请输入用户名或邮箱" required autocomplete="username">
+                    <span class="error-message" id="usernameError"></span>
+                </div>
+
+                <!-- 密码 -->
+                <div class="input-group">
+                    <label for="password">密码</label>
+                    <input type="password" id="password" name="password" placeholder="请输入密码" required autocomplete="current-password" minlength="6">
+                    <span class="error-message" id="passwordError"></span>
+                </div>
+
+                <!-- 额外选项：记住我与忘记密码 -->
+                <div class="form-options">
+                    <label class="remember-me">
+                        <input type="checkbox" id="remember" name="remember">
+                        <span class="checkmark"></span>
+                        记住我
+                    </label>
+                    <a href="#" class="forgot-link" id="forgotLink">忘记密码？</a>
+                </div>
+
+                <!-- 登录按钮 -->
+                <button type="submit" class="login-btn" id="loginBtn">登 录</button>
+
+                <!-- 注册引导 -->
+                <p class="register-guide">
+                    还没有账户？ <a href="#" id="registerLink">立即注册</a>
+                </p>
+            </form>
+
+            <!-- 反馈消息区域（用于显示成功/错误提示） -->
+            <div class="feedback-area" id="feedbackArea" aria-live="polite"></div>
+        </div>
+    </main>
+
+    <!-- 简单的页脚占位（可选） -->
+    <footer class="page-footer">
+        <p>&copy; 2025 示例平台. 所有权利保留.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

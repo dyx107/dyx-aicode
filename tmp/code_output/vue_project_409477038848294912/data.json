@@ -1,0 +1,42 @@
+{
+  "name": "陈一鸣",
+  "title": "全栈开发者",
+  "description": "热衷于用代码创造优雅的数字体验",
+  "location": "上海",
+  "experience": "4年经验",
+  "avatar": "https://picsum.photos/200/200?random=portrait",
+  "skills": [
+    { "name": "React / Vue", "icon": "⚛️", "level": 90 },
+    { "name": "移动端开发", "icon": "📱", "level": 85 },
+    { "name": "Node.js", "icon": "🖥️", "level": 80 },
+    { "name": "UI/UX 设计", "icon": "🎨", "level": 70 }
+  ],
+  "works": [
+    {
+      "title": "智慧零售管理平台",
+      "desc": "为连锁品牌打造的实时数据看板与库存管理系统",
+      "image": "https://picsum.photos/400/240?random=work1"
+    },
+    {
+      "title": "个人博客「林间小憩」",
+      "desc": "基于Vue3的极简博客，支持Markdown与暗色模式",
+      "image": "https://picsum.photos/400/240?random=work2"
+    },
+    {
+      "title": "城市天气小程序",
+      "desc": "微信小程序，日均活跃用户2w+，天气预警推送",
+      "image": "https://picsum.photos/400/240?random=work3"
+    }
+  ],
+  "about": [
+    "你好！我是陈一鸣，一名全栈开发者，目前定居上海。大学毕业后从后端起步，逐渐向前端与全栈方向拓展，喜欢用技术解决真实问题。",
+    "工作之余，我热衷于开源贡献、写技术博客，也喜欢摄影和徒步。我相信好的代码就像好的文章——清晰、简洁、有温度。",
+    "目前就职于「云创科技」担任前端负责人，带领团队开发企业级SaaS产品。持续学习中，永远保持好奇心。"
+  ],
+  "contacts": [
+    { "label": "电子邮箱", "url": "mailto:yiming.chen@example.com", "icon": "📧" },
+    { "label": "GitHub", "url": "https://github.com", "icon": "🐙" },
+    { "label": "掘金主页", "url": "https://juejin.cn", "icon": "📝" }
+  ],
+  "footer": "© 2025 陈一鸣 · 用代码创造可能性"
+}

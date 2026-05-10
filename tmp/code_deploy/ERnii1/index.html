@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>信越科技 · 企业首页</title>
+  <!-- 样式引用 -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 导航栏 -->
+  <header class="navbar">
+    <div class="container">
+      <a href="#" class="logo">信越科技</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#hero">首页</a>
+        <a href="#services">服务</a>
+        <a href="#about">关于</a>
+        <a href="#contact">联系</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="菜单">☰</button>
+    </div>
+  </header>
+
+  <!-- 英雄区 (Hero) -->
+  <section id="hero" class="hero">
+    <div class="container hero-flex">
+      <div class="hero-text">
+        <h1>用数字引擎<br>驱动未来商业</h1>
+        <p>我们提供领先的云计算、AI 与企业数字化解决方案，助力全球超过 2000 家客户实现智能升级。</p>
+        <a href="#services" class="btn-primary">探索服务</a>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/600/400?random=1" alt="科技办公环境" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- 服务区域 -->
+  <section id="services" class="section services">
+    <div class="container">
+      <h2 class="section-title">核心业务</h2>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-icon">☁️</div>
+          <h3>云计算</h3>
+          <p>弹性混合云架构，安全合规，支撑业务快速迭代与全球化部署。</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🤖</div>
+          <h3>人工智能</h3>
+          <p>从 NLP 到计算机视觉，为企业提供可落地的 AI 解决方案。</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📊</div>
+          <h3>数据智能</h3>
+          <p>实时数据分析与商业智能看板，让决策更精准。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于我们 -->
+  <section id="about" class="section about">
+    <div class="container about-flex">
+      <div class="about-image">
+        <img src="https://picsum.photos/600/400?random=2" alt="团队协作" loading="lazy">
+      </div>
+      <div class="about-text">
+        <h2>关于信越</h2>
+        <p>信越科技成立于 2015 年，总部位于深圳，在全球设有 8 个分支机构。我们始终以技术驱动创新，已为金融、制造、零售等行业提供数字化转型服务。</p>
+        <p>团队由 300+ 名工程师与顾问组成，累积获得 50 余项技术专利与认证。致力于成为客户最值得信赖的数字化伙伴。</p>
+        <a href="#contact" class="btn-secondary">联系我们</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系区域 -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2 class="section-title">取得联系</h2>
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <p><strong>📧</strong> info@xinyue-tech.com</p>
+          <p><strong>📞</strong> +86 755 8888 6666</p>
+          <p><strong>📍</strong> 深圳市南山区科技园信越大厦 18F</p>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <input type="text" placeholder="姓名" required>
+          <input type="email" placeholder="邮箱" required>
+          <textarea rows="3" placeholder="留言 …" required></textarea>
+          <button type="submit" class="btn-primary">发送</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 信越科技 · 用技术重塑商业</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript 引用 -->
+  <script src="script.js"></script>
+</body>
+</html>

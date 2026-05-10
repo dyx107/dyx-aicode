@@ -1,0 +1,155 @@
+/* style.css — 极简、响应式、网格+弹性布局 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  background: #faf9f8;
+  color: #1e1e1e;
+  line-height: 1.6;
+  padding: 1.5rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* 头部 */
+.site-header {
+  text-align: center;
+  padding: 1.8rem 0 1rem;
+  border-bottom: 1px solid #e0ddd7;
+  margin-bottom: 2rem;
+}
+.site-header h1 {
+  font-size: 2.2rem;
+  font-weight: 500;
+  letter-spacing: -0.5px;
+}
+.tagline {
+  color: #5b5b5b;
+  font-size: 1rem;
+  margin-top: 0.25rem;
+}
+
+/* 网格：默认3列，移动1列 */
+.content-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.8rem;
+  margin-bottom: 2.5rem;
+}
+
+.blog-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.03), 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.25s ease;
+  display: flex;
+  flex-direction: column;
+}
+.blog-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 28px rgba(0, 0, 0, 0.06);
+}
+.blog-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  background: #e8e4de;
+}
+.card-text {
+  padding: 1.2rem 1.2rem 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.card-text h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.35;
+  margin-bottom: 0.3rem;
+}
+.meta {
+  font-size: 0.8rem;
+  color: #7a7a7a;
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.2px;
+}
+.card-text p {
+  font-size: 0.95rem;
+  color: #3a3a3a;
+  margin-bottom: 1rem;
+  flex: 1;
+}
+.read-more {
+  color: #2b5f8a;
+  font-weight: 500;
+  text-decoration: none;
+  align-self: flex-start;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.15s;
+}
+.read-more:hover {
+  border-bottom-color: #2b5f8a;
+}
+
+/* about 区块 */
+.about-section {
+  background: #f0ede8;
+  padding: 1.8rem 2rem;
+  border-radius: 32px;
+  margin: 1rem 0 1.8rem;
+}
+.about-section h2 {
+  font-weight: 500;
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+.contact {
+  margin-top: 0.6rem;
+  font-size: 0.95rem;
+}
+#email-link {
+  color: #1e3b5c;
+  text-decoration: underline dotted;
+  cursor: pointer;
+}
+
+/* 尾部 */
+.site-footer {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #5f5f5f;
+  padding: 1.2rem 0 0.5rem;
+  border-top: 1px solid #e0ddd7;
+}
+
+/* ===== 响应式 ===== */
+@media (max-width: 800px) {
+  .content-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.2rem;
+  }
+  body {
+    padding: 1rem;
+  }
+}
+@media (max-width: 540px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .site-header h1 {
+    font-size: 1.8rem;
+  }
+  .about-section {
+    padding: 1.5rem 1.2rem;
+  }
+  .blog-card img {
+    height: 180px;
+  }
+}

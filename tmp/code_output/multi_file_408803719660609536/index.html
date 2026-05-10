@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>注册首页 · 背景色</title>
+  <!-- 样式表通过 link 引入 -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 主容器：注册卡片，垂直水平居中 -->
+  <main class="register-wrapper">
+    <article class="register-card">
+      <!-- 左侧装饰区 (品牌展示) -->
+      <section class="card-brand">
+        <div class="brand-icon">✦</div>
+        <h1 class="brand-title">创享未来</h1>
+        <p class="brand-subtitle">注册即开启个性化体验</p>
+        <div class="brand-illustration">
+          <!-- 占位装饰图 (符合主题) -->
+          <img src="https://picsum.photos/400/300?random=1" alt="品牌示意" loading="lazy">
+        </div>
+      </section>
+
+      <!-- 右侧注册表单区 -->
+      <section class="card-form">
+        <h2 class="form-heading">创建账户</h2>
+        <p class="form-description">填写以下信息，轻松加入</p>
+
+        <!-- 注册表单 (无实际提交，仅演示交互) -->
+        <form id="registerForm" action="#" method="post" novalidate>
+          <!-- 用户名 -->
+          <div class="form-group">
+            <label for="username">用户名</label>
+            <input type="text" id="username" name="username" placeholder="例如: johndoe" required minlength="3" autocomplete="username">
+            <span class="error-message" id="usernameError"></span>
+          </div>
+
+          <!-- 邮箱 -->
+          <div class="form-group">
+            <label for="email">电子邮箱</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email">
+            <span class="error-message" id="emailError"></span>
+          </div>
+
+          <!-- 密码 -->
+          <div class="form-group">
+            <label for="password">密码</label>
+            <input type="password" id="password" name="password" placeholder="至少8位字符" required minlength="8" autocomplete="new-password">
+            <span class="error-message" id="passwordError"></span>
+          </div>
+
+          <!-- 确认密码 -->
+          <div class="form-group">
+            <label for="confirmPassword">确认密码</label>
+            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="再次输入密码" required autocomplete="off">
+            <span class="error-message" id="confirmError"></span>
+          </div>
+
+          <!-- 同意条款 (复选框) -->
+          <div class="form-group checkbox-group">
+            <input type="checkbox" id="agreeTerms" name="agreeTerms" required>
+            <label for="agreeTerms">我已阅读并同意 <a href="#" class="terms-link">服务条款</a> 和 <a href="#" class="terms-link">隐私政策</a></label>
+            <span class="error-message" id="termsError"></span>
+          </div>
+
+          <!-- 注册按钮 -->
+          <button type="submit" id="registerBtn" class="btn-primary">注册新账户</button>
+
+          <p class="login-hint">
+            已有账户？ <a href="#" class="login-link">立即登录</a>
+          </p>
+        </form>
+      </section>
+    </article>
+  </main>
+
+  <!-- 引入 JavaScript (放在 body 结束前) -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechBlog · 编程与架构</title>
+  <!-- 样式表 -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 导航栏 (包含Logo) -->
+  <header class="header">
+    <div class="header-inner container">
+      <img class="logo" src="https://dashscope-5859.oss-cn-wulanchabu-acdr-1.aliyuncs.com/1d/9e/20260508/6514ac22/d9d8d750-4883-4681-98af-3e49587faa9a4185987043.png?Expires=1778315928&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=ukzHReD2KPVLBywQHz%2FHW%2B91fr4%3D" alt="TechBlog Logo">
+      <nav class="nav-links">
+        <a href="#">教程</a>
+        <a href="#">架构</a>
+        <a href="#">关于</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 主视觉 / 编程场景 (Banner) 包含建筑/程序员氛围 -->
+  <section class="banner">
+    <div class="banner-overlay">
+      <h1>🧩 编程 · 架构 · 实战</h1>
+      <p>从代码细节到系统设计，构建技术深度</p>
+    </div>
+  </section>
+
+  <!-- 主要内容区域：两栏布局 -->
+  <div class="main-content container">
+    <!-- 左侧：教程卡片 & 架构卡片 -->
+    <main class="articles">
+      <!-- 教程卡片 1 (HTML / 代码) -->
+      <article class="card">
+        <img src="https://images.pexels.com/photos/16023919/pexels-photo-16023919.jpeg?auto=compress&cs=tinysrgb&h=350" alt="HTML 代码结构" loading="lazy">
+        <div class="card-body">
+          <h2>HTML 语义化与结构</h2>
+          <p>从文档流到可访问性，构建扎实的网页骨架。</p>
+          <span class="tag">前端</span><span class="tag">HTML</span>
+        </div>
+      </article>
+
+      <!-- 教程卡片 2 (JavaScript + 编程) -->
+      <article class="card">
+        <img src="https://images.pexels.com/photos/31177212/pexels-photo-31177212.jpeg?auto=compress&cs=tinysrgb&h=350" alt="JavaScript 代码" loading="lazy">
+        <div class="card-body">
+          <h2>JavaScript 深入浅出</h2>
+          <p>作用域、闭包、异步，彻底掌握 JS 核心。</p>
+          <span class="tag">JavaScript</span><span class="tag">进阶</span>
+        </div>
+      </article>
+
+      <!-- 架构卡片 1 (系统流程图: 请求处理流程) -->
+      <article class="card card-arch">
+        <img src="https://yuai-1428889968.cos.ap-nanjing.myqcloud.com/mermaid/3uB77/mermaid_output_3055605309536994349.svg" alt="系统架构流程图" loading="lazy" style="background:#f3f6fc; padding:0.4rem;">
+        <div class="card-body">
+          <h2>系统整体架构 · 请求流程</h2>
+          <p>从 Web 服务器到应用层、数据库，理解经典三层架构。</p>
+          <span class="tag arch-tag">系统架构</span><span class="tag">后端</span>
+        </div>
+      </article>
+
+      <!-- 教程卡片 3 (Python 代码) -->
+      <article class="card">
+        <img src="https://images.pexels.com/photos/270623/pexels-photo-270623.png?auto=compress&cs=tinysrgb&h=350" alt="Python 代码" loading="lazy">
+        <div class="card-body">
+          <h2>Python 后端与 API 设计</h2>
+          <p>FastAPI + Pydantic, 构建高效的 RESTful 服务。</p>
+          <span class="tag">Python</span><span class="tag">API</span>
+        </div>
+      </article>
+
+      <!-- 架构卡片 2 (博客前后端交互流程) -->
+      <article class="card card-arch">
+        <img src="https://yuai-1428889968.cos.ap-nanjing.myqcloud.com/mermaid/im9mu/mermaid_output_529168576903382622.svg" alt="博客前后端交互图" loading="lazy" style="background:#f3f6fc; padding:0.4rem;">
+        <div class="card-body">
+          <h2>博客前后端交互流程</h2>
+          <p>用户请求 → CDN → 负载均衡 → 微服务 → 数据库。</p>
+          <span class="tag arch-tag">架构</span><span class="tag">全栈</span>
+        </div>
+      </article>
+
+      <!-- 教程卡片 4 (PHP / 代码语言) -->
+      <article class="card">
+        <img src="https://images.pexels.com/photos/270348/pexels-photo-270348.jpeg?auto=compress&cs=tinysrgb&h=350" alt="PHP 代码" loading="lazy">
+        <div class="card-body">
+          <h2>PHP 与现代 Web 开发</h2>
+          <p>从 Laravel 到性能优化，企业级实践。</p>
+          <span class="tag">PHP</span><span class="tag">后端</span>
+        </div>
+      </article>
+
+      <!-- 教程卡片 5 (AI 辅助编程) -->
+      <article class="card">
+        <img src="https://images.pexels.com/photos/34804018/pexels-photo-34804018.jpeg?auto=compress&cs=tinysrgb&h=350" alt="AI 辅助编码" loading="lazy">
+        <div class="card-body">
+          <h2>AI 辅助编程实战</h2>
+          <p>Copilot 与 ChatGPT 提示词技巧，提效 50%。</p>
+          <span class="tag">AI</span><span class="tag">效率</span>
+        </div>
+      </article>
+
+      <!-- ===== 新增建筑/架构类图片作为额外技术氛围 ===== -->
+      <!-- 建筑与开发环境 -->
+      <article class="card">
+        <img src="https://images.pexels.com/photos/23440116/pexels-photo-23440116.jpeg?auto=compress&cs=tinysrgb&h=350" alt="厦门大学指引牌" loading="lazy">
+        <div class="card-body">
+          <h2>技术之路 · 方向比速度重要</h2>
+          <p>清晰的学习路线，如同路标，引领系统化成长。</p>
+          <span class="tag">方向</span><span class="tag">成长</span>
+        </div>
+      </article>
+    </main>
+
+    <!-- 右侧边栏 (教程专栏Logo / 热门 / 编程场景) -->
+    <aside class="sidebar">
+      <div class="side-card">
+        <img class="side-icon" src="https://dashscope-5859.oss-cn-wulanchabu-acdr-1.aliyuncs.com/1d/53/20260508/6514ac22/0297a294-69f2-4d0a-a0eb-bb317c3888d3393015672.png?Expires=1778315934&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=py4d4%2BMjoNYGmLeX7WjQmvpt3nY%3D" alt="TC 博客图标">
+        <h3>📘 编程专栏</h3>
+        <p>系统化教程，从语言基础到系统架构，陪你进阶。</p>
+      </div>
+
+      <div class="side-card">
+        <h3>🔥 热门教程</h3>
+        <ul>
+          <li><a href="#">⚛️ React 18 核心原理</a></li>
+          <li><a href="#">📦 微服务网关设计</a></li>
+          <li><a href="#">🐍 Python 异步编程</a></li>
+          <li><a href="#">☕ Java 并发实战</a></li>
+          <li><a href="#">🗄️ 数据库索引策略</a></li>
+        </ul>
+      </div>
+
+      <!-- 代码场景卡片 (开发者编程) -->
+      <div class="side-card">
+        <img src="https://images.pexels.com/photos/7988114/pexels-photo-7988114.jpeg?auto=compress&cs=tinysrgb&h=350" alt="程序员写代码" loading="lazy" style="width:100%; border-radius:12px; margin-bottom:6px;">
+        <p style="font-size:0.9rem; color:#1e3a5f;">💻 每日精进 · 编码架构两不误</p>
+      </div>
+
+      <!-- 展示建筑/结构 (与现代架构呼应) 用传统建筑木塔体现架构美感 -->
+      <div class="side-card">
+        <img src="https://images.pexels.com/photos/32964720/pexels-photo-32964720.jpeg?auto=compress&cs=tinysrgb&h=350" alt="古代木塔 建筑细节" loading="lazy" style="width:100%; border-radius:12px;">
+        <p style="font-size:0.9rem; margin-top:6px; color:#1e3a5f;">🏛️ 架构之美 · 从传统到现代</p>
+      </div>
+    </aside>
+  </div>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <p>© 2025 TechBlog · 用代码构建知识</p>
+  </footer>
+
+  <!-- 交互脚本 (轻量增强) -->
+  <script src="script.js"></script>
+</body>
+</html>

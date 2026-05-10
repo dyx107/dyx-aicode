@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>任务记录 · 极简清单</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 主应用容器 -->
+  <main id="app" class="container">
+    <!-- 标题区域 -->
+    <header class="app-header">
+      <h1><span class="icon-check">✓</span> 任务记录</h1>
+      <p class="subhead">轻量待办清单 · 今日事今日毕</p>
+    </header>
+
+    <!-- 任务输入区 -->
+    <section class="task-input-area" aria-label="新建任务">
+      <div class="input-group">
+        <input type="text" id="taskInput" placeholder="例如：完成设计稿评审" maxlength="120" autocomplete="off">
+        <button id="addButton" class="btn-primary" aria-label="添加任务">添加</button>
+      </div>
+      <small class="hint">按 Enter 键快速添加</small>
+    </section>
+
+    <!-- 任务统计与筛选 -->
+    <section class="toolbar" aria-label="任务控制栏">
+      <span class="counter" id="taskCounter">0 项任务</span>
+      <div class="filter-group">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="active">待办</button>
+        <button class="filter-btn" data-filter="completed">已完成</button>
+      </div>
+    </section>
+
+    <!-- 任务列表 -->
+    <section class="task-list-container" aria-label="任务列表">
+      <ul id="taskList" class="task-list">
+        <!-- 任务将动态渲染到这里 -->
+        <!-- 示例占位任务会在 JavaScript 中初始化 -->
+      </ul>
+      <!-- 空状态占位 -->
+      <div class="empty-placeholder" id="emptyPlaceholder">
+        <p>✨ 这里空空的，添加一条任务吧</p>
+      </div>
+    </section>
+
+    <!-- 底部操作 -->
+    <footer class="app-footer">
+      <button id="clearCompletedBtn" class="btn-ghost" title="清除所有已完成任务">清除已完成</button>
+      <span class="footer-info">点击任务文字切换状态</span>
+    </footer>
+  </main>
+
+  <!-- 引用 JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

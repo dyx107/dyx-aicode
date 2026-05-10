@@ -1,0 +1,121 @@
+/* style.css · 极简企业风格 —— 总行数控制 + 响应式卡片 */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: #f8fafc;
+  color: #0b1e33;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+/* 头部 = 主视觉 */
+.hero {
+  background: linear-gradient(145deg, #1a3a5c 0%, #10263d 100%);
+  color: white;
+  padding: 3.5rem 1.5rem 2.8rem;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+.hero h1 {
+  font-size: 2.4rem;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.hero p {
+  margin-top: 0.6rem;
+  font-size: 1.1rem;
+  opacity: 0.85;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1.8rem;
+  background: white;
+  color: #1a3a5c;
+  padding: 0.65rem 2rem;
+  border-radius: 40px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.btn:hover {
+  background: #e3edf7;
+  transform: scale(1.02);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.08);
+}
+
+/* 主区域 —— 响应式卡片网格 */
+main {
+  flex: 1;
+  padding: 2.5rem 1.5rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.grid-card {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.8rem;
+}
+
+.card {
+  background: white;
+  border-radius: 24px;
+  padding: 1.8rem 1.5rem;
+  box-shadow: 0 8px 24px rgba(0, 20, 40, 0.06);
+  transition: transform 0.2s;
+  border: 1px solid rgba(255,255,255,0.3);
+  backdrop-filter: blur(2px);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card h3 {
+  font-size: 1.35rem;
+  margin-bottom: 0.6rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #1a3a5c;
+}
+
+.card p {
+  color: #2c445e;
+  font-size: 0.95rem;
+}
+
+/* 页脚 */
+footer {
+  text-align: center;
+  padding: 1.8rem 1rem;
+  color: #3f556c;
+  border-top: 1px solid rgba(0,0,0,0.04);
+  background: white;
+  font-size: 0.9rem;
+}
+
+/* 响应式 · 移动端自适应 */
+@media (max-width: 700px) {
+  .hero h1 { font-size: 2rem; }
+  .grid-card {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .card { padding: 1.5rem; }
+}
+
+/* 极简全局适配 */
+@media (max-width: 480px) {
+  .hero { padding: 2.5rem 1rem 2rem; }
+  .btn { padding: 0.5rem 1.6rem; }
+}

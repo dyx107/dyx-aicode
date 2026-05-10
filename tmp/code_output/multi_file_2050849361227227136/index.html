@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+  <title>任务记录 · 极简清单</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <h1>📋 任务记录</h1>
+      <p class="subhead">保持专注，一次一件</p>
+    </header>
+
+    <main>
+      <!-- 添加任务区域 -->
+      <section class="task-input-area" aria-label="添加新任务">
+        <form id="task-form" class="task-form">
+          <label for="task-input" class="sr-only">新任务内容</label>
+          <input type="text" id="task-input" class="task-input" placeholder="写一个任务，比如 “整理笔记”" required autocomplete="off">
+          <button type="submit" class="btn-add" id="btn-add">➕ 添加</button>
+        </form>
+      </section>
+
+      <!-- 筛选与统计 -->
+      <section class="filter-bar" aria-label="任务筛选与统计">
+        <div class="filter-group">
+          <button type="button" class="filter-btn active" data-filter="all">全部</button>
+          <button type="button" class="filter-btn" data-filter="active">未完成</button>
+          <button type="button" class="filter-btn" data-filter="completed">已完成</button>
+        </div>
+        <span class="task-count" id="task-count">0 项任务</span>
+      </section>
+
+      <!-- 任务列表 -->
+      <section class="task-list-wrapper" aria-label="任务列表">
+        <ul id="task-list" class="task-list">
+          <!-- 任务将通过 JavaScript 动态渲染 -->
+          <!-- 初始示例任务，方便展示设计 -->
+        </ul>
+        <div class="empty-state" id="empty-state">
+          <p>✨ 这里还没有任务</p>
+          <p class="hint">在上面输入框添加一条吧</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p>任务记录 · 可完成、可删除、可筛选</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

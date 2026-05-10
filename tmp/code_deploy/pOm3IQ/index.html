@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>陈一鸣 · 个人主页</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+      background: #f0f4f8;
+      color: #1a2332;
+      line-height: 1.6;
+    }
+    .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+    /* 导航 */
+    nav {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 20px 0; border-bottom: 1px solid #dce3ec;
+    }
+    nav h2 { font-size: 1.3rem; color: #2c5282; }
+    nav a {
+      text-decoration: none; color: #2c5282; margin-left: 20px;
+      font-weight: 500; transition: color 0.2s;
+    }
+    nav a:hover { color: #1a365d; }
+
+    /* 首屏 */
+    .hero {
+      text-align: center; padding: 80px 20px 60px;
+      background: linear-gradient(135deg, #2c5282 0%, #1a365d 100%);
+      color: white; border-radius: 0 0 40px 40px; margin-bottom: 50px;
+    }
+    .hero img {
+      width: 120px; height: 120px; border-radius: 50%;
+      object-fit: cover; border: 4px solid rgba(255,255,255,0.3);
+      margin-bottom: 20px;
+    }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 8px; }
+    .hero p { font-size: 1.1rem; opacity: 0.9; max-width: 500px; margin: 0 auto; }
+    .hero .tagline {
+      display: inline-block; margin-top: 16px;
+      background: rgba(255,255,255,0.15); padding: 6px 20px;
+      border-radius: 20px; font-size: 0.9rem;
+    }
+
+    /* 区块标题 */
+    .section-title {
+      font-size: 1.6rem; margin-bottom: 24px; color: #1a365d;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .section-title::after {
+      content: ''; flex: 1; height: 2px; background: #dce3ec;
+    }
+
+    /* 技能卡片 */
+    .skills-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 16px; margin-bottom: 50px;
+    }
+    .skill-card {
+      background: white; padding: 20px; border-radius: 16px;
+      text-align: center; box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+      transition: transform 0.2s;
+    }
+    .skill-card:hover { transform: translateY(-4px); }
+    .skill-card .icon { font-size: 2rem; margin-bottom: 8px; }
+    .skill-card h3 { font-size: 1rem; color: #2c5282; }
+    .skill-card .bar {
+      margin-top: 10px; height: 6px; background: #e8edf5;
+      border-radius: 4px; overflow: hidden;
+    }
+    .skill-card .bar span {
+      display: block; height: 100%; background: #2c5282;
+      border-radius: 4px;
+    }
+
+    /* 作品网格 */
+    .works-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px; margin-bottom: 50px;
+    }
+    .work-card {
+      background: white; border-radius: 20px; overflow: hidden;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.04); transition: transform 0.2s;
+    }
+    .work-card:hover { transform: translateY(-4px); }
+    .work-card img {
+      width: 100%; height: 180px; object-fit: cover; display: block;
+    }
+    .work-card .info { padding: 16px 18px 20px; }
+    .work-card h3 { font-size: 1.1rem; margin-bottom: 4px; color: #1a365d; }
+    .work-card p { font-size: 0.9rem; color: #4a5a72; }
+
+    /* 关于 */
+    .about-section {
+      background: white; border-radius: 24px; padding: 32px;
+      margin-bottom: 50px; box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    }
+    .about-section p { margin-bottom: 12px; font-size: 1rem; color: #2d4055; }
+
+    /* 联系 */
+    .contact-links {
+      display: flex; justify-content: center; gap: 24px; margin: 30px 0 50px;
+    }
+    .contact-links a {
+      text-decoration: none; color: #2c5282; font-weight: 500;
+      padding: 10px 24px; border: 2px solid #dce3ec; border-radius: 30px;
+      transition: all 0.2s;
+    }
+    .contact-links a:hover {
+      background: #2c5282; color: white; border-color: #2c5282;
+    }
+
+    /* 页脚 */
+    footer {
+      text-align: center; padding: 24px 0; color: #5a6f88;
+      border-top: 1px solid #dce3ec; font-size: 0.9rem;
+    }
+
+    /* 响应式 */
+    @media (max-width: 600px) {
+      .hero { padding: 50px 16px 40px; }
+      .hero h1 { font-size: 1.8rem; }
+      nav a { margin-left: 12px; font-size: 0.9rem; }
+      .contact-links { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <h2>👋 一鸣</h2>
+      <div>
+        <a href="#skills">技能</a>
+        <a href="#works">作品</a>
+        <a href="#about">关于</a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <img src="https://picsum.photos/200/200?random=portrait" alt="个人头像">
+    <h1>陈一鸣</h1>
+    <p>全栈开发者 · 热衷于用代码创造优雅的数字体验</p>
+    <span class="tagline">📍 上海 · 4年经验</span>
+  </section>
+
+  <div class="container">
+    <!-- 技能 -->
+    <h2 class="section-title" id="skills">🛠️ 技能专长</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="icon">⚛️</div>
+        <h3>React / Vue</h3>
+        <div class="bar"><span style="width:90%"></span></div>
+      </div>
+      <div class="skill-card">
+        <div class="icon">📱</div>
+        <h3>移动端开发</h3>
+        <div class="bar"><span style="width:85%"></span></div>
+      </div>
+      <div class="skill-card">
+        <div class="icon">🖥️</div>
+        <h3>Node.js</h3>
+        <div class="bar"><span style="width:80%"></span></div>
+      </div>
+      <div class="skill-card">
+        <div class="icon">🎨</div>
+        <h3>UI/UX 设计</h3>
+        <div class="bar"><span style="width:70%"></span></div>
+      </div>
+    </div>
+
+    <!-- 作品 -->
+    <h2 class="section-title" id="works">📂 精选作品</h2>
+    <div class="works-grid">
+      <div class="work-card">
+        <img src="https://picsum.photos/400/240?random=work1" alt="作品1">
+        <div class="info">
+          <h3>智慧零售管理平台</h3>
+          <p>为连锁品牌打造的实时数据看板与库存管理系统</p>
+        </div>
+      </div>
+      <div class="work-card">
+        <img src="https://picsum.photos/400/240?random=work2" alt="作品2">
+        <div class="info">
+          <h3>个人博客「林间小憩」</h3>
+          <p>基于Vue3的极简博客，支持Markdown与暗色模式</p>
+        </div>
+      </div>
+      <div class="work-card">
+        <img src="https://picsum.photos/400/240?random=work3" alt="作品3">
+        <div class="info">
+          <h3>城市天气小程序</h3>
+          <p>微信小程序，日均活跃用户2w+，天气预警推送</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 关于 -->
+    <h2 class="section-title" id="about">🧑‍💻 关于我</h2>
+    <div class="about-section">
+      <p>你好！我是陈一鸣，一名全栈开发者，目前定居上海。大学毕业后从后端起步，逐渐向前端与全栈方向拓展，喜欢用技术解决真实问题。</p>
+      <p>工作之余，我热衷于开源贡献、写技术博客，也喜欢摄影和徒步。我相信好的代码就像好的文章——清晰、简洁、有温度。</p>
+      <p>目前就职于「云创科技」担任前端负责人，带领团队开发企业级SaaS产品。持续学习中，永远保持好奇心。</p>
+    </div>
+
+    <!-- 联系 -->
+    <div class="contact-links">
+      <a href="mailto:yiming.chen@example.com">📧 电子邮箱</a>
+      <a href="https://github.com" target="_blank">🐙 GitHub</a>
+      <a href="https://juejin.cn" target="_blank">📝 掘金主页</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 陈一鸣 · 用代码创造可能性</p>
+  </footer>
+
+  <script>
+    // 页面交互：平滑滚动 + 卡片点击反馈
+    document.addEventListener('DOMContentLoaded', () => {
+      // 导航平滑滚动
+      document.querySelectorAll('nav a').forEach(link => {
+        link.addEventListener('click', e => {
+          const target = document.querySelector(link.getAttribute('href'));
+          if (target) {
+            e.preventDefault();
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      });
+
+      // 作品卡片点击展示信息
+      document.querySelectorAll('.work-card').forEach(card => {
+        card.addEventListener('click', () => {
+          const title = card.querySelector('h3')?.innerText || '作品';
+          alert(`📌 查看作品详情：${title}（演示交互）`);
+        });
+      });
+
+      // 头像点击小彩蛋
+      const avatar = document.querySelector('.hero img');
+      if (avatar) {
+        avatar.addEventListener('click', () => {
+          const msgs = ['👋 你好呀！', '🌟 感谢访问~', '💻 代码改变世界'];
+          alert(msgs[Math.floor(Math.random() * msgs.length)]);
+        });
+      }
+
+      console.log('✅ 个人网站已加载 · 陈一鸣');
+    });
+  </script>
+</body>
+</html>

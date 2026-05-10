@@ -1,0 +1,153 @@
+/* 动漫主题风格 — 霓虹/柔和融合 · 响应式卡片 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: #0b0e1a;   /* 深邃夜空 */
+  color: #f0edf5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.5;
+}
+
+/* 首屏：渐变 + 动态光晕 */
+.anime-hero {
+  background: radial-gradient(circle at 20% 30%, #2b1f4c, #10131f);
+  padding: 3.5rem 1.5rem 3rem;
+  text-align: center;
+  border-bottom: 2px solid rgba(255, 200, 255, 0.1);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6);
+}
+
+.anime-hero h1 {
+  font-size: 3rem;
+  background: linear-gradient(135deg, #f6a7ff, #7fc7ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  letter-spacing: 2px;
+  text-shadow: 0 0 10px rgba(170, 120, 255, 0.3);
+}
+
+.anime-hero p {
+  margin: 0.8rem 0 1.5rem;
+  font-size: 1.2rem;
+  opacity: 0.9;
+  color: #cdd6f0;
+}
+
+.explore-btn {
+  display: inline-block;
+  background: linear-gradient(145deg, #c084fc, #9a6aff);
+  color: white;
+  padding: 0.65rem 2.2rem;
+  border-radius: 40px;
+  font-weight: 600;
+  text-decoration: none;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 15px rgba(160, 100, 255, 0.5);
+  transition: 0.2s;
+}
+
+.explore-btn:hover {
+  transform: scale(1.04);
+  box-shadow: 0 8px 20px rgba(180, 120, 255, 0.7);
+}
+
+/* 网格卡片 — 响应式三列 */
+.grid-collection {
+  max-width: 1100px;
+  margin: 2.5rem auto;
+  padding: 0 1.2rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.8rem;
+  flex: 1;
+}
+
+/* 单张动漫卡片 */
+.anime-card {
+  background: #181d30;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.7);
+  transition: transform 0.25s ease, box-shadow 0.3s;
+  border: 1px solid rgba(255, 180, 255, 0.08);
+}
+
+.anime-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 30px rgba(110, 70, 200, 0.3);
+}
+
+.anime-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.card-content {
+  padding: 1.2rem 1.2rem 1.6rem;
+}
+
+.card-content h3 {
+  font-size: 1.4rem;
+  background: linear-gradient(to right, #d2b0ff, #b3d0ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 0.2rem;
+}
+
+.tag {
+  display: inline-block;
+  background: #2f2a4a;
+  padding: 0.2rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.7rem;
+  color: #c1b0e8;
+  letter-spacing: 0.5px;
+  margin: 0.3rem 0 0.5rem;
+}
+
+.card-content p {
+  color: #b7bfda;
+  font-size: 0.9rem;
+  margin-top: 0.4rem;
+}
+
+/* 页脚 */
+.anime-footer {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  color: #8b8fad;
+  background: #0b0e1a;
+  border-top: 1px solid #20253b;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+
+/* 响应式：平板 & 手机 */
+@media (max-width: 780px) {
+  .grid-collection {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.4rem;
+  }
+  .anime-hero h1 { font-size: 2.4rem; }
+}
+
+@media (max-width: 500px) {
+  .grid-collection {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+  }
+  .anime-hero { padding: 2.5rem 1rem 2rem; }
+  .anime-hero h1 { font-size: 2rem; }
+}

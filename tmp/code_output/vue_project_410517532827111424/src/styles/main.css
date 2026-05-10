@@ -1,0 +1,26 @@
+:root {
+  --primary: #6366f1;
+  --primary-dark: #4f46e5;
+  --accent: #a78bfa;
+  --danger: #ef4444;
+  --success: #10b981;
+  --text: #1e293b;
+  --text-light: #94a3b8;
+  --border: #e2e8f0;
+  --bg: #f1f5f9;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{font-size:16px;-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,'Noto Sans SC',sans-serif;color:var(--text);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+button{cursor:pointer;font-family:inherit}
+input,button,textarea{font-family:inherit}
+
+.container{max-width:1040px;margin:0 auto;padding:0 16px}
+.page{min-height:calc(100vh - 56px - 32px)}
+
+/* Transition */
+.fade-enter-active,.fade-leave-active{transition:opacity .3s ease}
+.fade-enter-from,.fade-leave-to{opacity:0}

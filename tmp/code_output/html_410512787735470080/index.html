@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>图书馆 · 首页</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:'Segoe UI',system-ui,sans-serif;background:#f5f2ed;color:#1f2b38;line-height:1.5;display:flex;flex-direction:column;min-height:100vh}
+    header{background:linear-gradient(135deg,#2b3d4f,#1a2835);color:#f0efe7;padding:2rem 1.5rem;text-align:center}
+    header h1{font-size:2rem;font-weight:400;letter-spacing:2px}
+    header p{margin:.3rem 0 1rem;opacity:.8;font-size:.95rem}
+    .search-wrap{display:flex;justify-content:center;gap:.5rem;flex-wrap:wrap}
+    .search-wrap input{padding:.5rem 1rem;border:none;border-radius:30px;width:230px;font-size:.9rem}
+    .search-wrap button{background:#d8c8b3;border:none;padding:.5rem 1.2rem;border-radius:30px;font-weight:600;color:#1a2835;cursor:pointer;transition:.2s}
+    .search-wrap button:hover{background:#e3d6c4}
+    main{flex:1;max-width:960px;margin:2rem auto;padding:0 1rem;width:100%}
+    .feature{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-bottom:2rem}
+    .card{background:#fff;border-radius:20px;padding:1.4rem;box-shadow:0 4px 12px rgba(0,0,0,.04);text-align:center}
+    .card h3{font-size:1.1rem;color:#2b3d4f;margin-bottom:.3rem}
+    .card p{font-size:.85rem;color:#4e5f6e}
+    .hot-list{background:#fff;border-radius:20px;padding:1.2rem 1.5rem;box-shadow:0 4px 12px rgba(0,0,0,.04)}
+    .hot-list h3{margin-bottom:.8rem;font-size:1.1rem}
+    .hot-list li{padding:.4rem 0;list-style:none;border-bottom:1px solid #eee;font-size:.9rem}
+    .hot-list li:last-child{border:none}
+    footer{text-align:center;padding:1.2rem;color:#6b7c8b;font-size:.8rem;background:#fff;border-top:1px solid #e5e2dc}
+    @media(max-width:600px){.feature{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<header>
+  <h1>📖 图书馆</h1>
+  <p>安静一座城，温暖一本书</p>
+  <div class="search-wrap">
+    <input type="text" placeholder="书名、作者、关键词…" id="searchInput">
+    <button id="searchBtn">🔍 搜索</button>
+  </div>
+</header>
+<main>
+  <div class="feature">
+    <div class="card"><h3>📚 热门借阅</h3><p>《百年孤独》等12本</p></div>
+    <div class="card"><h3>🆕 新书上架</h3><p>本周新增28本</p></div>
+    <div class="card"><h3>⏳ 即将到期</h3><p>你有3本书即将归还</p></div>
+  </div>
+  <div class="hot-list">
+    <h3>🔥 本周热门图书</h3>
+    <ul id="bookList">
+      <li>《三体》· 刘慈欣</li>
+      <li>《活着》· 余华</li>
+      <li>《小王子》· 圣埃克苏佩里</li>
+      <li>《人类简史》· 赫拉利</li>
+      <li>《你当像鸟飞往你的山》· 塔拉</li>
+    </ul>
+  </div>
+</main>
+<footer>© 2025 图书馆 · 以书为媒</footer>
+<script>
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    const q=document.getElementById('searchInput').value.trim()
+    alert(q?`📚 正在搜索“${q}”… (演示交互)`:'🔍 请输入搜索关键词')
+  })
+  document.querySelectorAll('.card').forEach(c=>c.addEventListener('click',function(){
+    alert(`📖 ${this.querySelector('h3').innerText} · 点击查看详情`)
+  }))
+</script>
+</body>
+</html>
